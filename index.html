@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cool Point Karachi | AC Repair, Fitting and Gas Charging in DHA</title>
-<meta name="description" content="Cool Point: AC fitting, AC repair, gas charging, AC shifting and inverter card repair in DHA, Clifton and nearby areas of Karachi. Open 9am to 10pm. Call 0300 3527774.">
+<meta name="description" content="Cool Point Karachi, since 2010: AC fitting, repair, gas charging, shifting, AC sale and purchase, plus fridge, dispenser, washing machine and water cooler repair in DHA and nearby areas of Karachi. Open 9am to 10pm. Call 0300 3527774.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HVACBusiness","name":"Cool Point Karachi","telephone":"+923003527774","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"areaServed":["DHA Karachi","Clifton","Korangi Road","Gizri"],"openingHours":"Mo-Su 09:00-22:00","description":"AC fitting, repair, gas charging, shifting and inverter card repair in DHA Karachi and nearby areas."}
+{"@context":"https://schema.org","@type":"HVACBusiness","name":"Cool Point Karachi","telephone":"+923003527774","address":{"@type":"PostalAddress","addressLocality":"Karachi","addressCountry":"PK"},"areaServed":["DHA Karachi","Clifton","Korangi Road","Gizri"],"openingHours":"Mo-Su 09:00-22:00","foundingDate":"2010-04-01","description":"AC fitting, repair, gas charging, shifting, AC sale and purchase, and fridge, dispenser, washing machine and water cooler repair in DHA Karachi and nearby areas."}
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -42,35 +42,186 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,
 .send{width:100%;background:var(--heat);color:#1A0E03}
 footer{padding:36px 0 48px;color:var(--mute)}
 @media(max-width:420px){.two{grid-template-columns:1fr}}
+html{scroll-behavior:smooth}
+body{padding-bottom:84px}
+[hidden]{display:none!important}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:600;font-size:15px;margin-bottom:8px;padding:0}
+.svcs{display:grid;gap:10px}
+.svc{display:flex;gap:14px;align-items:center;background:var(--surf);border:1.5px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 2px 8px rgba(15,42,58,.06)}
+.ico{flex:none;width:84px;height:84px;border-radius:12px;background:var(--tint);color:var(--blue);display:grid;place-items:center}
+.ico svg{width:52px;height:52px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.info{flex:1;min-width:0}
+.info b{display:block;color:var(--blue);font-size:18px;line-height:1.2;margin-bottom:2px}
+.info .d{display:block;color:var(--mute);font-size:14px}
+.info .pr{display:block;font-weight:800;margin:4px 0 8px}
+.add{border:2px solid var(--ink);background:var(--surf);color:var(--ink);border-radius:10px;padding:8px 18px;font:800 16px Figtree,system-ui,sans-serif;cursor:pointer}
+.add:focus-visible{outline:3px solid var(--heat);outline-offset:2px}
+.svc.on{border-color:var(--blue);background:var(--tint)}
+.step{display:flex;align-items:center;gap:10px;flex:none}
+.step button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--blue);background:var(--surf);color:var(--blue);font:800 22px/1 Figtree,system-ui,sans-serif;cursor:pointer}
+.step .p{background:var(--blue);color:#fff}
+.step button:focus-visible{outline:3px solid var(--heat);outline-offset:2px}
+.step output{min-width:22px;text-align:center;font-weight:800;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;margin:0}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surf);font-weight:600;font-size:15px}
+.chips input:checked+span{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--heat);outline-offset:2px}
+.sum{background:var(--tint);border-radius:12px;padding:12px 14px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:12px;z-index:5}
+.locbtn{width:100%;background:var(--tint);color:var(--ink);border:1.5px solid var(--blue)}
+.locmsg{margin:8px 0 0;color:var(--mute);font-size:14px}
+.locmsg.ok{color:#1E7B4B;font-weight:600}
+.bar b{display:block}
+.bar span{color:#CFE6F1;font-size:14px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-ac" viewBox="0 0 48 48"><rect x="5" y="10" width="38" height="14" rx="3"/><path d="M11 29c0 4 3 4 3 8M22 29c0 4 3 4 3 8M33 29c0 4 3 4 3 8"/></symbol>
+<symbol id="i-fix" viewBox="0 0 48 48"><path d="M31 7a10 10 0 0 0-9 13L8 34a4.2 4.2 0 0 0 6 6l14-14a10 10 0 0 0 13-9l-6 5-5-5 5-6a10 10 0 0 0-4-4z"/></symbol>
+<symbol id="i-gas" viewBox="0 0 48 48"><rect x="13" y="15" width="22" height="27" rx="6"/><path d="M20 15V8h8v7M19 27h10"/></symbol>
+<symbol id="i-card" viewBox="0 0 48 48"><rect x="10" y="10" width="28" height="28" rx="4"/><rect x="18" y="18" width="12" height="12"/><path d="M16 5v5M24 5v5M32 5v5M16 38v5M24 38v5M32 38v5M5 16h5M5 24h5M5 32h5M38 16h5M38 24h5M38 32h5"/></symbol>
+<symbol id="i-fridge" viewBox="0 0 48 48"><rect x="12" y="5" width="24" height="38" rx="4"/><path d="M12 20h24M17 12v4M17 26v8"/></symbol>
+</svg>
 <header>
   <div class="w">
     <p class="brand">Cool Point Karachi</p>
     <h1>AC repair, fitting and gas charging in DHA, Karachi</h1>
-    <p>DHA aur aas paas ke areas mein hamari team ghar aa kar kaam karti hai. Roz subah 9 se raat 10 tak.</p>
+    <p>2010 se Karachi mein khidmat. DHA aur aas paas ke areas mein hamari team ghar aa kar kaam karti hai. Roz subah 9 se raat 10 tak.</p>
     <div class="btns">
-      <a class="b heat" href="tel:03003527774">Call: 0300 3527774</a>
+      <a class="b heat" href="#kaam">Booking karein</a>
+      <a class="b ghost" href="tel:03003527774">Call: 0300 3527774</a>
       <a class="b ghost" href="https://wa.me/923003527774">WhatsApp</a>
     </div>
   </div>
 </header>
 
 <main class="w">
+  <section id="kaam">
+    <h2>Kaam chunein aur rates</h2>
+    <p class="sub">Jo kaam karwana hai uske saath Add dabayein. Ek se zyada AC hon to + dabayein. Andaza rates hain, final rate kaam dekh kar bataya jayega.</p>
+    <div class="svcs">
+      <div class="svc" data-name="AC fitting" data-price="3000">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-ac"/></svg></div>
+        <div class="info">
+          <b>AC fitting</b>
+          <span class="d">Naya AC lagwana</span>
+          <span class="pr">Rs 3,000 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="AC utarna" data-price="1500">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-ac"/></svg></div>
+        <div class="info">
+          <b>AC utarna</b>
+          <span class="d">AC ko utarna</span>
+          <span class="pr">Rs 1,500 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="AC shifting" data-price="4500">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-ac"/></svg></div>
+        <div class="info">
+          <b>AC shifting</b>
+          <span class="d">AC utar kar doosri jagah lagana</span>
+          <span class="pr">Rs 4,500 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="AC repair" data-price="3000">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-fix"/></svg></div>
+        <div class="info">
+          <b>AC repair</b>
+          <span class="d">AC ki kharabi dekh kar theek karna</span>
+          <span class="pr">Rs 3,000 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="Gas charging 1 ton" data-price="7000">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gas"/></svg></div>
+        <div class="info">
+          <b>Gas charging, 1 ton</b>
+          <span class="d">AC mein gas bharna</span>
+          <span class="pr">Rs 7,000 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="Gas charging 1.5 ton" data-price="8500">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gas"/></svg></div>
+        <div class="info">
+          <b>Gas charging, 1.5 ton</b>
+          <span class="d">AC mein gas bharna</span>
+          <span class="pr">Rs 8,500 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="Gas charging 2 ton" data-price="10000">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gas"/></svg></div>
+        <div class="info">
+          <b>Gas charging, 2 ton</b>
+          <span class="d">AC mein gas bharna</span>
+          <span class="pr">Rs 10,000 per AC</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="Inverter card repair" data-price="7500">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-card"/></svg></div>
+        <div class="info">
+          <b>Inverter card repair</b>
+          <span class="d">Inverter AC ke card ki repair</span>
+          <span class="pr">Rs 7,500 per AC (1 se 2 ton)</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+      <div class="svc" data-name="Fridge, dispenser, washing machine ya water cooler repair" data-price="0">
+        <div class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-fridge"/></svg></div>
+        <div class="info">
+          <b>Fridge, dispenser, washing machine, water cooler repair</b>
+          <span class="d">Rate kaam dekh kar bataya jayega</span>
+          <span class="pr">Rate call par</span>
+          <div class="act">
+            <button class="add" type="button">Add +</button>
+            <div class="step" hidden><button class="m" type="button" aria-label="Kam karein">&minus;</button><output>0</output><button class="p" type="button" aria-label="Zyada karein">+</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section>
-    <h2>Rates</h2>
-    <p class="sub">Andaza rates. Kaam dekh kar team final rate bata degi.</p>
-    <table>
-      <tr><td>AC fitting</td><td>Rs 3,000</td></tr>
-      <tr><td>AC utarna</td><td>Rs 1,500</td></tr>
-      <tr><td>AC shifting</td><td>Rs 4,500</td></tr>
-      <tr><td>AC repair</td><td>Rs 3,000</td></tr>
-      <tr><td>Gas charging, 1 ton</td><td>Rs 7,000</td></tr>
-      <tr><td>Gas charging, 1.5 ton</td><td>Rs 8,500</td></tr>
-      <tr><td>Gas charging, 2 ton</td><td>Rs 10,000</td></tr>
-      <tr><td>Inverter card repair, 1 se 2 ton</td><td>Rs 7,500</td></tr>
-    </table>
+    <h2>Ye kaam bhi karte hain</h2>
+    <p class="sub">Rate kaam dekh kar bataya jata hai. Call ya WhatsApp karein.</p>
+    <ul class="areas">
+      <li>AC sale aur purchase</li><li>Fridge repair</li><li>Water dispenser repair</li>
+      <li>Washing machine repair</li><li>Water cooler repair</li>
+    </ul>
   </section>
 
   <section>
@@ -85,76 +236,128 @@ footer{padding:36px 0 48px;color:var(--mute)}
 
   <section id="book">
     <h2>Booking karein</h2>
-    <p class="sub">Form bharein. Booking seedha hamare WhatsApp par pahunch jayegi.</p>
+    <p class="sub">Din aur waqt chunein, phir naam, number aur pata likhein. Booking seedha hamare WhatsApp par pahunch jayegi.</p>
     <div class="f">
-      <div class="two">
-        <div><label for="job">Kaam</label>
-          <select id="job">
-            <option>AC fitting</option><option>AC utarna</option><option>AC shifting</option>
-            <option>AC repair</option><option>Gas charging</option><option>Inverter card repair</option>
-          </select></div>
-        <div><label for="ton">Ton</label>
-          <select id="ton"><option>1</option><option selected>1.5</option><option>2</option><option>3</option></select></div>
-      </div>
-      <div class="price" id="price"></div>
-      <div class="two">
-        <div><label for="date">Din</label><input type="date" id="date"></div>
-        <div><label for="slot">Waqt</label>
-          <select id="slot"><option>Subah 9 se 12</option><option>Dopahar 12 se 3</option><option>Shaam 3 se 6</option><option>Raat 6 se 10</option></select></div>
-      </div>
-      <div><label for="area">Area</label>
-        <select id="area">
-          <option>DHA Phase 1</option><option>DHA Phase 2</option><option>DHA Phase 3</option><option>DHA Phase 4</option>
-          <option>DHA Phase 5</option><option>DHA Phase 6</option><option>DHA Phase 7</option><option>DHA Phase 8</option>
-          <option>Clifton</option><option>Gizri</option><option>Korangi Road</option><option>Doosra area</option>
-        </select></div>
+      <div class="sum" id="sum"></div>
+      <fieldset><legend>Kis din?</legend><div class="chips" id="days"></div></fieldset>
+      <fieldset><legend>Kis waqt?</legend>
+        <div class="chips">
+          <label><input type="radio" name="slot" value="Subah 9 se 12" checked><span>Subah 9 se 12</span></label>
+          <label><input type="radio" name="slot" value="Dopahar 12 se 3"><span>Dopahar 12 se 3</span></label>
+          <label><input type="radio" name="slot" value="Shaam 3 se 6"><span>Shaam 3 se 6</span></label>
+          <label><input type="radio" name="slot" value="Raat 6 se 10"><span>Raat 6 se 10</span></label>
+        </div>
+      </fieldset>
       <div><label for="name">Aapka naam</label><input id="name" autocomplete="name"></div>
       <div><label for="phone">Phone number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx"></div>
-      <div><label for="addr">Ghar ka pata</label><textarea id="addr" autocomplete="street-address" placeholder="Ghar number, street, building"></textarea></div>
-      <div><label for="issue">Masla (agar repair hai)</label><textarea id="issue" placeholder="Maslan: thandi hawa nahi aa rahi"></textarea></div>
+      <div><label>Ghar ki location</label>
+        <button class="b locbtn" id="locBtn" type="button">Meri maujooda location lagayein</button>
+        <p class="locmsg" id="locMsg">Ghar par hon to ye dabayein, team ko sahi jagah mil jayegi.</p></div>
+      <div><label for="addr">Ghar ka pata (ghar number, floor, nishani)</label><textarea id="addr" autocomplete="street-address" placeholder="Maslan: Ghar 12, street 5, doosri manzil"></textarea></div>
       <p id="err" role="alert"></p>
       <button class="b send" id="send" type="button">WhatsApp par booking bhejein</button>
     </div>
   </section>
 </main>
 
+<div class="bar" id="bar" hidden>
+  <div><b id="barCount"></b><span id="barTotal"></span></div>
+  <a class="b heat" href="#book">Aage barhein</a>
+</div>
+
 <footer>
-  <div class="w">Cool Point Karachi. AC fitting, repair, gas charging aur shifting. Call: <a href="tel:03003527774">0300 3527774</a>. Roz subah 9 se raat 10 tak.</div>
+  <div class="w">Cool Point Karachi. AC, fridge, dispenser, washing machine aur water cooler ka kaam. Call: <a href="tel:03003527774">0300 3527774</a>. Roz subah 9 se raat 10 tak.</div>
 </footer>
 
 <script>
 var $=function(s){return document.querySelector(s)};
-var GAS={"1":7000,"1.5":8500,"2":10000};
-function price(job,ton){
-  if(job==="AC fitting")return 3000;
-  if(job==="AC utarna")return 1500;
-  if(job==="AC shifting")return 4500;
-  if(job==="AC repair")return 3000;
-  if(job==="Gas charging")return GAS[ton]||0;
-  if(job==="Inverter card repair")return ["1","1.5","2"].indexOf(ton)>-1?7500:0;
-  return 0;
+var RECORD_URL="";
+function record(d){if(!RECORD_URL)return Promise.resolve();return fetch(RECORD_URL,{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/json"},body:JSON.stringify(d)}).catch(function(){})}
+window.addEventListener("pageshow",function(){$("#send").disabled=false});
+function money(n){return "Rs "+n.toLocaleString("en-US")}
+function picks(){
+  var out=[];
+  document.querySelectorAll(".svc").forEach(function(s){
+    var q=parseInt(s.querySelector("output").textContent,10)||0;
+    if(q>0)out.push({name:s.dataset.name,price:parseInt(s.dataset.price,10)||0,q:q});
+  });
+  return out;
 }
-function priceText(){var p=price($("#job").value,$("#ton").value);return p?"Rs "+p.toLocaleString("en-US"):"Rate call par batayein"}
-function showPrice(){$("#price").textContent="Andaza rate: "+priceText()}
-$("#job").addEventListener("change",showPrice);
-$("#ton").addEventListener("change",showPrice);
-showPrice();
-var d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());
-var today=d.toISOString().slice(0,10);
-$("#date").min=today;$("#date").value=today;
+function summary(){
+  var p=picks(),total=0,unk=false,count=0;
+  var lines=p.map(function(x){
+    count+=x.q;
+    if(x.price){total+=x.price*x.q;return x.q+" x "+x.name+" = "+money(x.price*x.q)}
+    unk=true;return x.q+" x "+x.name+" (rate call par)";
+  });
+  var rate=p.length?(total?money(total)+(unk?" aur baqi kaam ka rate call par":""):"Rate call par batayein"):"";
+  return {lines:lines,count:count,rate:rate,empty:!p.length};
+}
+function refresh(){
+  var s=summary();
+  $("#bar").hidden=s.empty;
+  $("#barCount").textContent=s.count+" kaam chune";
+  $("#barTotal").textContent="Andaza: "+s.rate;
+  $("#sum").innerHTML=s.empty?"Upar se kaam chunein, jitne AC ka kaam hai utni baar + dabayein.":s.lines.join("<br>")+"<br><b>Andaza rate: "+s.rate+"</b>";
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest(".add,.m,.p");
+  if(!b)return;
+  var c=b.closest(".svc"),o=c.querySelector("output");
+  var n=parseInt(o.textContent,10)||0;
+  if(b.classList.contains("add"))n=1;
+  else n=b.classList.contains("p")?Math.min(n+1,50):Math.max(n-1,0);
+  o.textContent=n;
+  c.querySelector(".step").hidden=n<1;
+  c.querySelector(".add").hidden=n>0;
+  c.classList.toggle("on",n>0);
+  refresh();
+});
+var DN=["Itwaar","Peer","Mangal","Budh","Jumeraat","Jumma","Hafta"];
+(function(){
+  var h="";
+  for(var i=0;i<5;i++){
+    var d=new Date();d.setDate(d.getDate()+i);
+    var iso=new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    var label=i===0?"Aaj":i===1?"Kal":DN[d.getDay()]+" "+d.getDate();
+    h+='<label><input type="radio" name="day" value="'+iso+'" data-l="'+label+'"'+(i===0?" checked":"")+'><span>'+label+'</span></label>';
+  }
+  $("#days").innerHTML=h;
+})();
+refresh();
+var LOC=null;
+$("#locBtn").addEventListener("click",function(){
+  var msg=$("#locMsg"),btn=$("#locBtn");
+  if(LOC){LOC=null;msg.className="locmsg";msg.textContent="Location hata di gayi.";btn.textContent="Meri maujooda location lagayein";return}
+  if(!navigator.geolocation){msg.textContent="Is phone mein location ka option nahi mila. Pata likh dein.";return}
+  msg.className="locmsg";msg.textContent="Location dhoondh raha hoon...";
+  navigator.geolocation.getCurrentPosition(function(p){
+    LOC={lat:p.coords.latitude,lng:p.coords.longitude,acc:Math.round(p.coords.accuracy)};
+    msg.className="locmsg ok";
+    msg.textContent="Location lag gayi (andaza "+LOC.acc+" meter tak sahi). Hatane ke liye dobara dabayein.";
+    btn.textContent="Location lag gayi, hatayein";
+  },function(){
+    msg.className="locmsg";
+    msg.textContent="Location nahi mili. Phone ki location on karke dobara koshish karein, ya pata likh dein.";
+  },{enableHighAccuracy:true,timeout:15000,maximumAge:0});
+});
 $("#send").addEventListener("click",function(){
-  var name=$("#name").value.trim(),phone=$("#phone").value.trim(),addr=$("#addr").value.trim(),date=$("#date").value;
+  var s=summary(),name=$("#name").value.trim(),phone=$("#phone").value.trim(),addr=$("#addr").value.trim();
+  var day=document.querySelector('input[name="day"]:checked'),slot=document.querySelector('input[name="slot"]:checked').value;
   var m="";
-  if(!name)m="Apna naam likhein.";
+  if(s.empty)m="Upar se kam az kam ek kaam chunein (+ dabayein).";
+  else if(!name)m="Apna naam likhein.";
   else if(phone.replace(/\D/g,"").length<10)m="Sahi phone number likhein.";
-  else if(!addr)m="Ghar ka pata likhein.";
-  else if(!date||date<today)m="Aaj ya aane wala din chunein.";
+  else if(!addr&&!LOC)m="Location lagayein ya ghar ka pata likhein.";
   $("#err").textContent=m;
   if(m)return;
-  var t="Cool Point booking\nKaam: "+$("#job").value+", "+$("#ton").value+" ton\nRate: "+priceText()+"\nDin: "+date+", "+$("#slot").value+"\nArea: "+$("#area").value+"\nNaam: "+name+"\nPhone: "+phone+"\nPata: "+addr;
-  var issue=$("#issue").value.trim();
-  if(issue)t+="\nMasla: "+issue;
-  window.location.href="https://wa.me/923003527774?text="+encodeURIComponent(t);
+  var din=day.getAttribute("data-l")+" ("+day.value+")";
+  var link=LOC?"https://www.google.com/maps?q="+LOC.lat.toFixed(6)+","+LOC.lng.toFixed(6):"";
+  var t="Cool Point booking\nKaam:\n"+s.lines.join("\n")+"\nKul tadaad: "+s.count+"\nAndaza rate: "+s.rate+"\nDin: "+din+"\nWaqt: "+slot+"\nNaam: "+name+"\nPhone: "+phone+"\nPata: "+(addr||"(location se)")+(link?"\nLocation: "+link:"");
+  var wa="https://wa.me/923003527774?text="+encodeURIComponent(t);
+  var data={naam:name,phone:phone,pata:addr,location:link,kaam:s.lines.join("; "),kul_tadaad:s.count,rate:s.rate,din:din,waqt:slot};
+  $("#send").disabled=true;
+  Promise.race([record(data),new Promise(function(r){setTimeout(r,2500)})]).then(function(){window.location.href=wa});
 });
 </script>
 </body>
