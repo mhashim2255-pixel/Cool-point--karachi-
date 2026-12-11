@@ -25,7 +25,7 @@ header p{margin:0 0 20px;color:#CFE6F1;max-width:46ch}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
 a.b,button.b{display:inline-block;padding:13px 20px;border-radius:12px;border:0;font:800 16px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .heat{background:var(--heat);color:#1A0E03}
-.ghost{border:1.5px solid #8FD3F0;color:#fff}
+a.b.ghost,button.b.ghost{border:1.5px solid #8FD3F0;color:#fff}
 section{padding:32px 0 0}
 h2{font-size:22px;margin:0 0 6px;font-weight:800}
 .sub{color:var(--mute);margin:0 0 14px}
@@ -97,10 +97,10 @@ header{background:linear-gradient(135deg,#0F2A3A 0%,#17607F 100%)}
 .logo{width:72px;height:auto;border-radius:16px;flex:none;border:2px solid rgba(255,255,255,.28)}
 .top .brand{margin:0;font-size:20px}
 .shot{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid var(--line);margin:0 0 14px}
-.fab{position:fixed;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;z-index:6}
-.fab a{width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(15,42,58,.3);border:1.5px solid var(--line)}
+.fab{position:fixed;right:6px;top:58%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:6}
+.fab a{width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(15,42,58,.3);border:1.5px solid var(--line)}
 .fab a:focus-visible{outline:3px solid var(--heat);outline-offset:2px}
-.fab svg{width:30px;height:30px}
+.fab svg{width:26px;height:26px}
 .bar b{display:block}
 .bar span{color:#CFE6F1;font-size:14px}
 </style>
@@ -124,7 +124,6 @@ header{background:linear-gradient(135deg,#0F2A3A 0%,#17607F 100%)}
     <div class="btns">
       <a class="b heat" href="#kaam">Booking karein</a>
       <a class="b ghost" href="tel:03003527774">Call: 0300 3527774</a>
-      <a class="b ghost" href="https://wa.me/923003527774">WhatsApp</a>
       <button class="b ghost" id="installBtn" type="button" hidden>App install karein</button>
     </div>
   </div>
